@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Shortlink Copier",
+  "version": "1.1",
+  "permissions": ["contextMenus", "clipboardWrite"],
+  "host_permissions": ["https://www.amazon.de/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.amazon.de/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+.amazon-shortlink-btn {
+  margin-left: 8px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  background: #ffd814;
+  color: #111;
+}
+
+.amazon-shortlink-btn:hover {
+  background: #f7ca00;
+}
